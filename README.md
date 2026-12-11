@@ -8,6 +8,7 @@ Chào mừng đến với **ObioRadar**, hệ thống AI tự động thu thập
 
 | Ngày | Bản tin |
 | :--- | :--- |
+| **2026-12-11** | [Đọc bản tin ngày 2026-12-11](./docs/daily/2026-12-11.md) |
 | **2026-12-10** | [Đọc bản tin ngày 2026-12-10](./docs/daily/2026-12-10.md) |
 | **2026-12-09** | [Đọc bản tin ngày 2026-12-09](./docs/daily/2026-12-09.md) |
 | **2026-12-08** | [Đọc bản tin ngày 2026-12-08](./docs/daily/2026-12-08.md) |
